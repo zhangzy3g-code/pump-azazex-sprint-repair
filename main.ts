@@ -42,7 +42,7 @@ import {
   type Pubkey,
 } from './vendor/makefun-bot.ts';
 
-const ORDER_SIZE = LAMPORTS_PER_SOL / 50n; // 0.02 SOL
+const ORDER_SIZE = (LAMPORTS_PER_SOL * 2n) / 100n; // 0.02 SOL, in lamports
 const ENTRY_WINDOW = 15; // slots after creation in which a buy may start
 const HOLD_LIMIT = 15; // slots after the buy decision before a time stop
 const BUNDLED_LIMIT = 0; // non-creator buyers allowed in the create slot
